@@ -1,5 +1,4 @@
 <h1 align="center">Hello, I'm Melanie Gonzalez</h1>
-<p align="center"><em>Actively seeking Data Engineer opportunities.</em> </p>
 
 <p align="center">
   <a href="mailto:melgp7423@yahoo.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
