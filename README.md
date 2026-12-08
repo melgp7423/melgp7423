@@ -59,4 +59,5 @@ Athena, Amazon QuickSight, GitHub Actions (CI/CD)
 ### Professional Certifications
 
 - [X] AWS Data Engineer – Associate - In Progress
+- [X] Databricks Fundamentals – November 2026
 - [X] Google Data Analytics - August 2026
